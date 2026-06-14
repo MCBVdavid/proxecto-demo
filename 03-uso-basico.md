@@ -1,0 +1,1 @@
+-e "## Atallos £tiles de Git\n- \`git status\` : ver estado\n- \`git log --oneline\` : historial curso" 
